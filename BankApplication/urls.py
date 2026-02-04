@@ -25,3 +25,4 @@ urlpatterns = [
     path('api/', include('ATM.Api.urls')),
 
 ]
+# include() is used to connect one URL file to another URL file.
